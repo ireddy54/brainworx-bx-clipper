@@ -123,3 +123,4 @@ The curve control sets the shape of the waveform ceiling, moving from soft round
 Brainworx and bx_clipper are trademarks of Brainworx Music and Media GmbH. Windows is a trademark of Microsoft Corporation. Plugin formats and host compatibility depend on the DAW and plugin version installed.
 
 <!-- m:94fae7b001 -->
+
